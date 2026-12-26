@@ -1,0 +1,33 @@
+{
+ "n": 4589,
+ "name": "Word Games Curator",
+ "function": "word games curator with annotated selection, criteria, personal rankings and local recommendations",
+ "palette": "#ffb703",
+ "layout": "stack",
+ "port": 45890,
+ "defaults": [
+  44.0,
+  11.0,
+  2.0,
+  8.0
+ ],
+ "result": [
+  33.0,
+  4.12,
+  27.0,
+  25.0
+ ],
+ "inputs": [
+  "Entries to rank (word game sessions)",
+  "Already ranked",
+  "Ranked per week",
+  "Weeks of curation"
+ ],
+ "outputs": [
+  "Still to rank",
+  "Needed per week",
+  "Projected ranked",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><rect x=\"24\" y=\"30\" width=\"34\" height=\"34\" rx=\"6\" fill=\"#ffb703\" opacity=\".55\"/><rect x=\"62\" y=\"30\" width=\"34\" height=\"34\" rx=\"6\" fill=\"none\" stroke=\"#ffb703\" stroke-width=\"6\"/><rect x=\"43\" y=\"68\" width=\"34\" height=\"34\" rx=\"6\" fill=\"none\" stroke=\"#ffb703\" stroke-width=\"6\"/><path d=\"M34 47 h14 M72 47 h14 M53 85 h14\" stroke=\"#ffb703\" stroke-width=\"5\" stroke-linecap=\"round\"/></svg>"
+}
